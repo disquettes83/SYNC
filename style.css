@@ -9,7 +9,7 @@
     --accent-b: #7b5ea7;
     --accent-c: #e8603c;
     --accent-d: #3cb8d4;
-    --serif: 'Cormorant Garamond', Georgia, serif;
+    --serif: 'Lora', Georgia, serif;
     --sans: 'Syne', sans-serif;
   }
 
@@ -193,7 +193,7 @@
 
   .hero-headline {
     font-family: var(--serif);
-    font-weight: 300;
+    font-weight: 400;
     font-size: clamp(4rem, 9vw, 8.5rem);
     line-height: 0.92;
     letter-spacing: -0.01em;
@@ -227,7 +227,7 @@
     line-height: 1.7;
     color: var(--fg-dim);
     max-width: 360px;
-    font-weight: 300;
+    font-weight: 400;
   }
   .hero-actions { display: flex; gap: 16px; align-items: center; }
 
@@ -370,7 +370,7 @@
   .service-title {
     font-family: var(--serif);
     font-size: 1.9rem;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.15;
     margin-bottom: 20px;
   }
@@ -389,7 +389,7 @@
   }
   .about-left h2 {
     font-family: var(--serif);
-    font-weight: 300;
+    font-weight: 400;
     font-size: clamp(2.5rem, 4vw, 3.8rem);
     line-height: 1.1;
   }
@@ -403,7 +403,7 @@
   .stat-val {
     font-family: var(--serif);
     font-size: 3rem;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1;
     background: linear-gradient(135deg, var(--fg) 0%, var(--fg-dim) 100%);
     -webkit-background-clip: text;
@@ -423,7 +423,7 @@
     font-size: 1.1rem;
     line-height: 1.85;
     color: var(--fg-dim);
-    font-weight: 300;
+    font-weight: 400;
     margin-bottom: 24px;
   }
   .about-right p:last-of-type { margin-bottom: 40px; }
@@ -514,7 +514,7 @@
   .reel-card-title {
     font-family: var(--serif);
     font-size: 1.15rem;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.2;
   }
   .reel-card-play {
@@ -544,7 +544,7 @@
   }
   .cta-band h2 {
     font-family: var(--serif);
-    font-weight: 300;
+    font-weight: 400;
     font-size: clamp(3rem, 6vw, 5.5rem);
     line-height: 1.05;
     margin-bottom: 40px;
@@ -559,7 +559,7 @@
     max-width: 480px;
     margin: 0 auto 52px;
     line-height: 1.75;
-    font-weight: 300;
+    font-weight: 400;
   }
   .cta-band-actions { display: flex; gap: 20px; justify-content: center; align-items: center; }
 
@@ -666,7 +666,7 @@
   }
   .modal-box h3 {
     font-family: var(--serif);
-    font-weight: 300;
+    font-weight: 400;
     font-size: 2.2rem;
     line-height: 1.1;
     margin-bottom: 14px;
@@ -677,7 +677,7 @@
     font-size: 1rem;
     line-height: 1.65;
     color: var(--fg-dim);
-    font-weight: 300;
+    font-weight: 400;
     max-width: 420px;
     margin-bottom: 40px;
   }
@@ -711,7 +711,7 @@
     color: var(--fg);
     font-family: var(--serif);
     font-size: 1.05rem;
-    font-weight: 300;
+    font-weight: 400;
     padding: 6px 2px 12px;
     cursor: text;
     transition: border-color 0.25s;
@@ -773,7 +773,7 @@
     color: var(--fg-dim);
     font-size: 1rem;
     line-height: 1.7;
-    font-weight: 300;
+    font-weight: 400;
   }
 
   @media (max-width: 640px) {
