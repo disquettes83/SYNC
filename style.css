@@ -164,6 +164,8 @@
   }
 
   /* Grid overlay */
+
+  /*
   .grid-overlay {
     position: absolute; inset: 0;
     background-image:
@@ -172,6 +174,9 @@
     background-size: 80px 80px;
     pointer-events: none;
   }
+
+
+  */
 
   .hero-eyebrow {
     font-size: 0.72rem;
