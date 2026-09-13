@@ -1,37 +1,43 @@
 // Cursor
   const cursor = document.getElementById('cursor');
   const ring = document.getElementById('cursorRing');
-  let mx = 0, my = 0, rx = 0, ry = 0;
-  document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; cursor.style.left = mx + 'px'; cursor.style.top = my + 'px'; });
-  function animRing() {
-    rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
-    ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
-    requestAnimationFrame(animRing);
+  if (cursor && ring) {
+    let mx = 0, my = 0, rx = 0, ry = 0;
+    document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; cursor.style.left = mx + 'px'; cursor.style.top = my + 'px'; });
+    function animRing() {
+      rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
+      ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
+      requestAnimationFrame(animRing);
+    }
+    animRing();
   }
-  animRing();
 
-  // Waveform bars
+  // Waveform bars (homepage hero only)
   const wf = document.getElementById('waveform');
-  const heights = [20,35,55,75,90,110,130,115,95,80,60,40,25,42,68,88,108,125,105,82,62,45,30,50,72,95,118,100,78,58];
-  heights.forEach((h, i) => {
-    const bar = document.createElement('div');
-    bar.className = 'wave-bar';
-    bar.style.height = h + 'px';
-    bar.style.animationDuration = (1.6 + Math.random() * 1.2) + 's';
-    bar.style.animationDelay = (i * 0.06) + 's';
-    wf.appendChild(bar);
-  });
+  if (wf) {
+    const heights = [20,35,55,75,90,110,130,115,95,80,60,40,25,42,68,88,108,125,105,82,62,45,30,50,72,95,118,100,78,58];
+    heights.forEach((h, i) => {
+      const bar = document.createElement('div');
+      bar.className = 'wave-bar';
+      bar.style.height = h + 'px';
+      bar.style.animationDuration = (1.6 + Math.random() * 1.2) + 's';
+      bar.style.animationDelay = (i * 0.06) + 's';
+      wf.appendChild(bar);
+    });
+  }
 
   // Ticker
-  const items = ['Film & TV Licensing','Brand Sync','Artist Placement','Trailer Music','Video Game Audio','Podcast Scoring','Documentary Sync','Commercial Licensing','Short Film','Streaming Originals'];
   const ticker = document.getElementById('ticker');
-  const all = [...items, ...items];
-  all.forEach(t => {
-    const div = document.createElement('div');
-    div.className = 'ticker-item';
-    div.innerHTML = `<span class="dot"></span>${t}`;
-    ticker.appendChild(div);
-  });
+  if (ticker) {
+    const items = ['Film & TV Licensing','Brand Sync','Artist Placement','Trailer Music','Video Game Audio','Podcast Scoring','Documentary Sync','Commercial Licensing','Short Film','Streaming Originals'];
+    const all = [...items, ...items];
+    all.forEach(t => {
+      const div = document.createElement('div');
+      div.className = 'ticker-item';
+      div.innerHTML = `<span class="dot"></span>${t}`;
+      ticker.appendChild(div);
+    });
+  }
 
   // Submit Music modal
   (function () {
@@ -43,6 +49,7 @@
     const note = document.getElementById('formNote');
     const formWrap = document.getElementById('modalFormWrap');
     const successView = document.getElementById('modalSuccess');
+    if (!overlay || !form) return;
     let lastFocused = null;
 
     function openModal() {

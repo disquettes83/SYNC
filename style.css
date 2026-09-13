@@ -68,6 +68,7 @@
     letter-spacing: 0.22em;
     text-transform: uppercase;
     color: var(--fg);
+    text-decoration: none;
     position: relative;
   }
   
@@ -85,6 +86,17 @@
     transition: color 0.25s;
   }
   .nav-links a:hover { color: var(--fg); }
+  .nav-links a.is-active {
+    color: var(--fg);
+    position: relative;
+  }
+  .nav-links a.is-active::after {
+    content: '';
+    position: absolute;
+    left: 0; right: 0; bottom: -8px;
+    height: 1px;
+    background: var(--accent-a);
+  }
   .nav-cta {
     background: transparent;
     border: 1px solid rgba(200,242,110,0.5);
@@ -174,10 +186,7 @@
     background-size: 80px 80px;
     pointer-events: none;
   }
-
-
-  */
-
+*/
   .hero-eyebrow {
     font-size: 0.72rem;
     letter-spacing: 0.28em;
@@ -784,4 +793,42 @@
   @media (max-width: 640px) {
     .modal-box { padding: 44px 28px; }
     .form-row { grid-template-columns: 1fr; gap: 24px; }
+  }
+
+  /* PROCESS LIST (Services page) */
+  .process-list {
+    border-top: 1px solid var(--fg-muted);
+  }
+  .process-item {
+    display: grid;
+    grid-template-columns: 80px 1fr 1.4fr;
+    gap: 40px;
+    padding: 36px 0;
+    border-bottom: 1px solid var(--fg-muted);
+    align-items: baseline;
+  }
+  .process-num {
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    color: var(--accent-a);
+  }
+  .process-title {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+  .process-desc {
+    font-size: 0.85rem;
+    line-height: 1.75;
+    color: var(--fg-dim);
+    max-width: 46ch;
+  }
+
+  @media (max-width: 640px) {
+    .process-item {
+      grid-template-columns: 1fr;
+      gap: 12px;
+      padding: 28px 0;
+    }
   }

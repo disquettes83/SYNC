@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services — SYNCWERK•</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">SYNCWERK<span>•</span></a>
+  <ul class="nav-links">
+    <li><a href="services.html" class="is-active">Services</a></li>
+    <li><a href="catalogue.html">Catalogue</a></li>
+    <li><a href="artists.html">Artists</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+  <button class="nav-cta js-open-submit-modal">Submit Music</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <div class="grid-overlay"></div>
+
+  <div class="hero-eyebrow">What we do</div>
+  <h1 class="hero-headline">
+    Licensing,<br>
+    <span class="highlight">handled</span> end<br>
+    <em>to end.</em>
+  </h1>
+  <div class="hero-sub-row">
+    <p class="hero-desc">
+      From first brief to final clearance, we manage sync licensing for film, television,
+      advertising, and interactive media — so creative teams can stay focused on the work.
+    </p>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-inner" id="ticker"></div>
+</div>
+
+<!-- SERVICES -->
+<section>
+  <div class="section-label">What we offer</div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-num">01</div>
+      <div class="service-title">Film &amp;<br>Television</div>
+      <p class="service-desc">End-to-end sync licensing for features, documentaries, series, and trailers. We negotiate publishing and master rights, prepare cue sheets, and manage clearance paperwork — so editors and music supervisors can stay focused on the cut.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-num">02</div>
+      <div class="service-title">Brand &amp;<br>Advertising</div>
+      <p class="service-desc">Strategic music placement for campaigns, product launches, and brand identities. We work directly with creative and brand teams to find sound that reinforces a campaign's tone without overpowering its message.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-num">03</div>
+      <div class="service-title">Artist<br>Representation</div>
+      <p class="service-desc">Proactive pitching, royalty management, and catalogue strategy for independent artists and labels seeking placement revenue, with terms that stay fair and transparent throughout.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section>
+  <div class="section-label">How it works</div>
+  <div class="process-list">
+    <div class="process-item">
+      <div class="process-num">01</div>
+      <div class="process-title">Brief received</div>
+      <p class="process-desc">You share the creative brief — mood, reference tracks, timing, and budget. The clearer the brief, the faster the turnaround.</p>
+    </div>
+    <div class="process-item">
+      <div class="process-num">02</div>
+      <div class="process-title">Curated shortlist</div>
+      <p class="process-desc">We pull from represented catalogues and trusted independent partners to return a shortlist within days, not weeks.</p>
+    </div>
+    <div class="process-item">
+      <div class="process-num">03</div>
+      <div class="process-title">Clearance &amp; licensing</div>
+      <p class="process-desc">Once a track is chosen, we handle publishing splits, master rights, and the licensing paperwork end to end.</p>
+    </div>
+    <div class="process-item">
+      <div class="process-num">04</div>
+      <div class="process-title">Delivery &amp; reporting</div>
+      <p class="process-desc">Final stems and cue sheets are delivered on schedule, with royalty reporting handled after the project airs.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band">
+  <h2>Ready to place your<br><em>music?</em></h2>
+  <p>Submit your catalogue for review and we will match your sound with the briefs that fit — no cold calls, no guesswork.</p>
+  <div class="cta-band-actions">
+    <button class="btn-primary js-open-submit-modal">Submit Your Music</button>
+    <button class="btn-ghost">
+      <span class="arrow"></span>
+      Brief us a project
+    </button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">SYNCWERK<span>•</span></div>
+  <ul class="footer-links">
+    <li><a href="#">Privacy</a></li>
+    <li><a href="#">Terms</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#">Instagram</a></li>
+    <li><a href="#">Spotify</a></li>
+  </ul>
+  <div class="footer-copy">© 2026 SYNCWERK• Music Agency</div>
+</footer>
+
+<!-- SUBMIT MODAL -->
+<div class="modal-overlay" id="submitModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+    <button class="modal-close" id="modalClose" type="button" aria-label="Close">&times;</button>
+
+    <div id="modalFormWrap">
+      <div class="modal-eyebrow">Submit your music</div>
+      <h3 id="submitModalTitle">Let's hear <em>it.</em></h3>
+      <p class="modal-intro">Tell us about you and your catalogue. We review every submission and reach out when there's a fit.</p>
+
+      <form class="modal-form" id="submitForm" action="https://formspree.io/f/mppzgrvv" method="POST">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="f-name">Name</label>
+            <input type="text" id="f-name" name="name" placeholder="Your full name" required>
+          </div>
+          <div class="form-field">
+            <label for="f-email">Email</label>
+            <input type="email" id="f-email" name="email" placeholder="you@email.com" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="f-artist">Artist / Project name</label>
+            <input type="text" id="f-artist" name="artist" placeholder="How you release music" required>
+          </div>
+          <div class="form-field">
+            <label for="f-genre">Genre</label>
+            <input type="text" id="f-genre" name="genre" placeholder="e.g. Ambient, Alt Rock">
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="f-links">Links to your music</label>
+          <input type="text" id="f-links" name="links" placeholder="Spotify, SoundCloud, Bandcamp…" required>
+        </div>
+        <div class="form-field">
+          <label for="f-message">Message</label>
+          <textarea id="f-message" name="message" placeholder="Anything else we should know?"></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary modal-submit" id="modalSubmitBtn">Send Submission</button>
+        <div class="form-note" id="formNote" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+
+    <div class="modal-success" id="modalSuccess">
+      <div class="success-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+      </div>
+      <h3>Got <em>it.</em></h3>
+      <p>Thanks for sending your music our way. We'll be in touch if there's a fit for an upcoming brief.</p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
