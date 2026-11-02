@@ -2,177 +2,175 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Artists — SYNCWERK•</title>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+<meta name="description" content="disquette•s is an Italian chillwave, retrowave and synth-pop producer, currently the only artist represented by SYNCWERK• for sync licensing.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SYNCWERK•">
+<meta property="og:title" content="disquette•s — SYNCWERK•">
+<meta property="og:description" content="Italian chillwave, retrowave and synth-pop producer, represented by SYNCWERK• for sync.">
+<meta name="theme-color" content="#060708">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;1,400&family=Syne:wght@400;700;800&display=swap">
 <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
 
-<div class="cursor" id="cursor"></div>
-<div class="cursor-ring" id="cursorRing"></div>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<!-- NAV -->
-<nav>
-  <a href="index.html" class="nav-logo">SYNCWERK<span>•</span></a>
-  <ul class="nav-links">
-    <li><a href="services.html">Services</a></li>
-    <li><a href="catalogue.html">Catalogue</a></li>
-    <li><a href="artists.html" class="is-active">Artists</a></li>
-    <li><a href="about.html">About</a></li>
-  </ul>
-  <button class="nav-cta js-open-submit-modal">Submit Music</button>
-</nav>
-
-<!-- HERO -->
-<section class="hero">
-  <div class="orb orb-1"></div>
-  <div class="orb orb-2"></div>
-  <div class="orb orb-3"></div>
-  <div class="grid-overlay"></div>
-
-  <div class="hero-eyebrow">For artists</div>
-  <h1 class="hero-headline">
-    Your music,<br>
-    <span class="highlight">working</span> while<br>
-    <em>you create.</em>
-  </h1>
-  <div class="hero-sub-row">
-    <p class="hero-desc">
-      We represent independent artists, producers, and labels for sync opportunities —
-      proactive pitching and transparent royalty reporting, always artist-first.
-    </p>
-  </div>
-</section>
-
-<!-- TICKER -->
-<div class="ticker">
-  <div class="ticker-inner" id="ticker"></div>
-</div>
-
-<!-- WHAT YOU GET -->
-<section>
-  <div class="section-label">What you get</div>
-  <div class="services-grid">
-    <div class="service-card">
-      <div class="service-num">01</div>
-      <div class="service-title">Proactive<br>Pitching</div>
-      <p class="service-desc">We take your catalogue directly to music supervisors and creative teams, matching tracks to live briefs instead of waiting for placements to happen.</p>
+<header class="site-header">
+  <nav class="nav" aria-label="Main">
+    <a href="index.html" class="nav-logo" aria-label="SYNCWERK home">SYNCWERK<span aria-hidden="true">•</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+    <div class="nav-menu" id="nav-menu">
+      <ul class="nav-links">
+        <li><a href="services.html">Services</a></li>
+        <li><a href="catalogue.html">Catalogue</a></li>
+        <li><a href="artists.html" aria-current="page">Artists</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <a class="nav-cta" href="contact.html#brief">Start a brief</a>
     </div>
-    <div class="service-card">
-      <div class="service-num">02</div>
-      <div class="service-title">Royalty<br>Management</div>
-      <p class="service-desc">Every sync is tracked from clearance through payment, with reporting you can actually read — no chasing statements.</p>
-    </div>
-    <div class="service-card">
-      <div class="service-num">03</div>
-      <div class="service-title">Catalogue<br>Strategy</div>
-      <p class="service-desc">We help shape how your catalogue is tagged, split, and positioned, so the right tracks surface for the right briefs.</p>
-    </div>
-  </div>
-</section>
+  </nav>
+</header>
 
-<!-- WHO WE REPRESENT -->
-<section>
-  <div class="about-split">
-    <div class="about-left">
-      <div class="section-label" style="margin-bottom:40px;">Who we represent</div>
-      <h2><em>Independent</em><br>by<br>default.</h2>
-    </div>
-    <div class="about-right">
-      <p>
-        We work with independent artists, producers, and small labels — across every genre —
-        who want their music considered for sync without giving up creative control.
+<main id="main">
+
+  <section class="hero hero--page">
+    <p class="hero-eyebrow">Represented artist</p>
+    <h1 class="hero-headline">disquette<span class="highlight">•</span>s</h1>
+    <div class="hero-sub-row">
+      <p class="hero-desc">
+        Italian producer of chillwave, retrowave and synth-pop. Currently the only artist
+        represented by SYNCWERK•.
       </p>
-      <p>
-        Representation is non-exclusive by default: your music stays yours, and we only
-        take a fee when a placement actually happens.
-      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="https://open.spotify.com/artist/0l0cLSyeAbCRXY4sxkH9kl" target="_blank" rel="noopener noreferrer">Listen on Spotify</a>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- CTA BAND -->
-<div class="cta-band">
-  <h2>Ready to place your<br><em>music?</em></h2>
-  <p>Submit your catalogue for review and we will match your sound with the briefs that fit — no cold calls, no guesswork.</p>
-  <div class="cta-band-actions">
-    <button class="btn-primary js-open-submit-modal">Submit Your Music</button>
-    <button class="btn-ghost">
-      <span class="arrow"></span>
-      Brief us a project
-    </button>
-  </div>
-</div>
+  <div class="ticker" aria-hidden="true"><div class="ticker-inner" data-ticker></div></div>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-logo">SYNCWERK<span>•</span></div>
+  <section class="section" aria-labelledby="bio-title">
+    <div class="split">
+      <div>
+        <p class="section-label section-label--tight">Biography</p>
+        <h2 class="split-title" id="bio-title">From<br><em>Amiga</em><br>to FL Studio.</h2>
+      </div>
+      <div class="prose">
+        <p>
+          disquette•s is an Italian solo project that began on a Commodore Amiga 600 in the
+          mid-1990s, moved through tracker software and settled on FL Studio in the early 2000s.
+        </p>
+        <p>
+          The sound draws on punk, post-punk, new wave, synth-pop, alternative rock, videogame
+          music, italo disco and eurodance, reshaped into warm, melodic electronic music.
+        </p>
+        <p>
+          Behind the project is more than 15 years of professional production, mixing and
+          mastering, which is why edits, stems and custom versions can be prepared quickly.
+        </p>
+        <ul class="link-list">
+          <li><a class="link-arrow" href="https://open.spotify.com/artist/0l0cLSyeAbCRXY4sxkH9kl" target="_blank" rel="noopener noreferrer">Spotify <span class="arrow" aria-hidden="true"></span></a></li>
+          <li><a class="link-arrow" href="https://www.discogs.com/artist/7231811-Disquettes" target="_blank" rel="noopener noreferrer">Discogs <span class="arrow" aria-hidden="true"></span></a></li>
+          <li><a class="link-arrow" href="https://www.instagram.com/disquettepop/" target="_blank" rel="noopener noreferrer">Instagram <span class="arrow" aria-hidden="true"></span></a></li>
+          <li><a class="link-arrow" href="https://disquettesmusic.netlify.app/" target="_blank" rel="noopener noreferrer">Official site <span class="arrow" aria-hidden="true"></span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="releases-title">
+    <h2 class="section-label" id="releases-title">Selected releases</h2>
+    <ul class="process-list">
+      <li class="process-item">
+        <span class="process-num">2026</span>
+        <h3 class="process-title">Square on Date</h3>
+        <p class="process-desc">disquette•s</p>
+      </li>
+      <li class="process-item">
+        <span class="process-num">2025</span>
+        <h3 class="process-title">Circle</h3>
+        <p class="process-desc">disquette•s</p>
+      </li>
+      <li class="process-item">
+        <span class="process-num">2024</span>
+        <h3 class="process-title">Transmission</h3>
+        <p class="process-desc">disquette•s with Emily "Wolf" O</p>
+      </li>
+      <li class="process-item">
+        <span class="process-num">2024</span>
+        <h3 class="process-title">Runaway (2014–2024)</h3>
+        <p class="process-desc">disquette•s with Emily "Wolf" O</p>
+      </li>
+      <li class="process-item">
+        <span class="process-num">2023</span>
+        <h3 class="process-title">Frostbitten Visions</h3>
+        <p class="process-desc">disquette•s</p>
+      </li>
+      <li class="process-item">
+        <span class="process-num">2023</span>
+        <h3 class="process-title">We Can Go On</h3>
+        <p class="process-desc">disquette•s</p>
+      </li>
+      <li class="process-item">
+        <span class="process-num">2023</span>
+        <h3 class="process-title">Out Soon</h3>
+        <p class="process-desc">disquette•s</p>
+      </li>
+      <li class="process-item">
+        <span class="process-num">2022</span>
+        <h3 class="process-title">Oppalla</h3>
+        <p class="process-desc">disquette•s</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="section" aria-labelledby="roster-title">
+    <div class="split">
+      <div>
+        <p class="section-label section-label--tight">For artists</p>
+        <h2 class="split-title" id="roster-title">Building<br>the roster<br><em>slowly.</em></h2>
+      </div>
+      <div class="prose">
+        <p>
+          We are not signing artists in volume. We listen to every submission, and when your
+          music fits the briefs we see, we'll start a conversation about representation.
+        </p>
+        <p>
+          Representation is non-exclusive: your music stays yours, and we only take a fee when
+          a placement actually happens.
+        </p>
+        <a href="contact.html#submit" class="link-arrow">Submit your music <span class="arrow" aria-hidden="true"></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" aria-labelledby="cta-title">
+    <h2 id="cta-title">Want this sound<br><em>in your project?</em></h2>
+    <p>Tell us about the scene, the mood and the timing. We'll send a shortlist from the disquette•s catalogue and a clear quote.</p>
+    <div class="cta-band-actions">
+      <a class="btn-primary" href="contact.html#brief">Start a brief</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p class="footer-logo">SYNCWERK<span aria-hidden="true">•</span></p>
   <ul class="footer-links">
-    <li><a href="#">Privacy</a></li>
-    <li><a href="#">Terms</a></li>
-    <li><a href="#">Contact</a></li>
-    <li><a href="#">Instagram</a></li>
-    <li><a href="#">Spotify</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+    <li><a href="https://open.spotify.com/artist/0l0cLSyeAbCRXY4sxkH9kl" target="_blank" rel="noopener noreferrer">disquette•s on Spotify</a></li>
   </ul>
-  <div class="footer-copy">© 2026 SYNCWERK• Music Agency</div>
+  <p class="footer-copy">© 2026 SYNCWERK•</p>
 </footer>
 
-<!-- SUBMIT MODAL -->
-<div class="modal-overlay" id="submitModal" aria-hidden="true">
-  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
-    <button class="modal-close" id="modalClose" type="button" aria-label="Close">&times;</button>
-
-    <div id="modalFormWrap">
-      <div class="modal-eyebrow">Submit your music</div>
-      <h3 id="submitModalTitle">Let's hear <em>it.</em></h3>
-      <p class="modal-intro">Tell us about you and your catalogue. We review every submission and reach out when there's a fit.</p>
-
-      <form class="modal-form" id="submitForm" action="https://formspree.io/f/mppzgrvv" method="POST">
-        <div class="form-row">
-          <div class="form-field">
-            <label for="f-name">Name</label>
-            <input type="text" id="f-name" name="name" placeholder="Your full name" required>
-          </div>
-          <div class="form-field">
-            <label for="f-email">Email</label>
-            <input type="email" id="f-email" name="email" placeholder="you@email.com" required>
-          </div>
-        </div>
-        <div class="form-row">
-          <div class="form-field">
-            <label for="f-artist">Artist / Project name</label>
-            <input type="text" id="f-artist" name="artist" placeholder="How you release music" required>
-          </div>
-          <div class="form-field">
-            <label for="f-genre">Genre</label>
-            <input type="text" id="f-genre" name="genre" placeholder="e.g. Ambient, Alt Rock">
-          </div>
-        </div>
-        <div class="form-field">
-          <label for="f-links">Links to your music</label>
-          <input type="text" id="f-links" name="links" placeholder="Spotify, SoundCloud, Bandcamp…" required>
-        </div>
-        <div class="form-field">
-          <label for="f-message">Message</label>
-          <textarea id="f-message" name="message" placeholder="Anything else we should know?"></textarea>
-        </div>
-
-        <button type="submit" class="btn-primary modal-submit" id="modalSubmitBtn">Send Submission</button>
-        <div class="form-note" id="formNote" role="status" aria-live="polite"></div>
-      </form>
-    </div>
-
-    <div class="modal-success" id="modalSuccess">
-      <div class="success-mark">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-      </div>
-      <h3>Got <em>it.</em></h3>
-      <p>Thanks for sending your music our way. We'll be in touch if there's a fit for an upcoming brief.</p>
-    </div>
-  </div>
-</div>
-
-<script src="script.js"></script>
 </body>
 </html>

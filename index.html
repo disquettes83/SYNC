@@ -2,275 +2,130 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SYNCWERK• — Music Licensing Agency</title>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>SYNCWERK• — Sync Licensing for Synth-Driven Music</title>
+<meta name="description" content="SYNCWERK• is an independent sync licensing agency. We currently represent disquette•s, an Italian chillwave, retrowave and synth-pop producer, for film, TV, advertising, games and online media.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SYNCWERK•">
+<meta property="og:title" content="SYNCWERK• — Sync Licensing for Synth-Driven Music">
+<meta property="og:description" content="Synth-driven music for film, TV, advertising and games, licensed directly from the artist.">
+<meta name="theme-color" content="#060708">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;1,400&family=Syne:wght@400;700;800&display=swap">
 <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
 
-<div class="cursor" id="cursor"></div>
-<div class="cursor-ring" id="cursorRing"></div>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<!-- NAV -->
-<nav>
-  <a href="index.html" class="nav-logo">SYNCWERK<span>•</span></a>
-  <ul class="nav-links">
-    <li><a href="services.html">Services</a></li>
-    <li><a href="catalogue.html">Catalogue</a></li>
-    <li><a href="artists.html">Artists</a></li>
-    <li><a href="about.html">About</a></li>
-  </ul>
-  <button class="nav-cta js-open-submit-modal">Submit Music</button>
-</nav>
-
-<!-- HERO -->
-<section class="hero">
-  <div class="orb orb-1"></div>
-  <div class="orb orb-2"></div>
-  <div class="orb orb-3"></div>
-  <div class="grid-overlay"></div>
-
-  <!-- Waveform decoration -->
-  <div class="waveform" id="waveform"></div>
-
-  <div class="hero-eyebrow">Music Sync Licensing Agency</div>
-  <h1 class="hero-headline">
-    The right<br>
-    <span class="highlight">sound</span> for<br>
-    <em>every frame.</em>
-  </h1>
-  <div class="hero-sub-row">
-    <p class="hero-desc">
-      We connect visionary music with the films, brands, and stories that need it most. 
-      Representing artists across every genre, globally.
-    </p>
-
-    <!--
-
-    <div class="hero-actions">
-      <button class="btn-primary">Explore Catalogue</button>
-      <button class="btn-ghost">
-        <span class="arrow"></span>
-        How it works
-      </button>
+<header class="site-header">
+  <nav class="nav" aria-label="Main">
+    <a href="index.html" class="nav-logo" aria-label="SYNCWERK home">SYNCWERK<span aria-hidden="true">•</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+    <div class="nav-menu" id="nav-menu">
+      <ul class="nav-links">
+        <li><a href="services.html">Services</a></li>
+        <li><a href="catalogue.html">Catalogue</a></li>
+        <li><a href="artists.html">Artists</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <a class="nav-cta" href="contact.html#brief">Start a brief</a>
     </div>
+  </nav>
+</header>
 
-    -->
+<main id="main">
 
-  </div>
-</section>
+  <section class="hero">
+    <div class="waveform" data-waveform aria-hidden="true"></div>
 
-<!-- TICKER -->
-<div class="ticker">
-  <div class="ticker-inner" id="ticker">
-    <!-- JS fills this -->
-  </div>
-</div>
-
-<!-- SERVICES -->
-<section>
-  <div class="section-label">What we do</div>
-  <div class="services-grid">
-    <div class="service-card">
-      <div class="service-num">01</div>
-      <div class="service-title">Film &amp;<br>Television</div>
-      <p class="service-desc">End-to-end sync licensing for features, documentaries, series, and trailers. We handle the clearances so you focus on the cut.</p>
-    </div>
-    <div class="service-card">
-      <div class="service-num">02</div>
-      <div class="service-title">Brand &amp;<br>Advertising</div>
-      <p class="service-desc">Strategic music placement for campaigns, product launches, and brand identities. Sound that sells without shouting.</p>
-    </div>
-    <div class="service-card">
-      <div class="service-num">03</div>
-      <div class="service-title">Artist<br>Representation</div>
-      <p class="service-desc">Proactive pitching, royalty management, and catalogue strategy for independent artists and labels seeking placement revenue.</p>
-    </div>
-  </div>
-</section>
-
-<!-- PLACEMENTS REEL 
-<div class="reel">
-  <div class="reel-label">Recent placements</div>
-  <div class="reel-cards">
-    <div class="reel-card">
-      <div class="reel-card-bg"></div>
-      <div class="reel-card-noise"></div>
-      <div class="reel-card-play">
-        <svg viewBox="0 0 16 16"><polygon points="4,2 14,8 4,14"/></svg>
-      </div>
-      <div class="reel-card-info">
-        <div class="reel-card-genre">Cinematic / Dark</div>
-        <div class="reel-card-title">HBO Drama Series — S03 Title Sequence</div>
-      </div>
-    </div>
-    <div class="reel-card">
-      <div class="reel-card-bg"></div>
-      <div class="reel-card-noise"></div>
-      <div class="reel-card-play">
-        <svg viewBox="0 0 16 16"><polygon points="4,2 14,8 4,14"/></svg>
-      </div>
-      <div class="reel-card-info">
-        <div class="reel-card-genre">Electronic / Ambient</div>
-        <div class="reel-card-title">Nike Global Campaign — Run Free</div>
-      </div>
-    </div>
-    <div class="reel-card">
-      <div class="reel-card-bg"></div>
-      <div class="reel-card-noise"></div>
-      <div class="reel-card-play">
-        <svg viewBox="0 0 16 16"><polygon points="4,2 14,8 4,14"/></svg>
-      </div>
-      <div class="reel-card-info">
-        <div class="reel-card-genre">Alt Rock / Indie</div>
-        <div class="reel-card-title">Sundance Feature Film — Closing Credits</div>
-      </div>
-    </div>
-    <div class="reel-card">
-      <div class="reel-card-bg"></div>
-      <div class="reel-card-noise"></div>
-      <div class="reel-card-play">
-        <svg viewBox="0 0 16 16"><polygon points="4,2 14,8 4,14"/></svg>
-      </div>
-      <div class="reel-card-info">
-        <div class="reel-card-genre">Neo-Soul / Jazz</div>
-        <div class="reel-card-title">Apple — Holiday Campaign 2024</div>
-      </div>
-    </div>
-  </div>
-</div>
--->
-
-<!-- ABOUT SPLIT -->
-<section>
-  <div class="about-split">
-    <div class="about-left">
-      <div class="section-label" style="margin-bottom:40px;">About SYNCWERK•</div>
-      <h2><em>Art</em><br>meets<br>opportunity.</h2>
-
-      <!--
-
-      <div class="about-stats">
-        <div>
-          <div class="stat-val">2.4<sup>k</sup></div>
-          <div class="stat-label">Artists Represented</div>
-        </div>
-        <div>
-          <div class="stat-val">140<sup>+</sup></div>
-          <div class="stat-label">Active Briefs / Month</div>
-        </div>
-        <div>
-          <div class="stat-val">38</div>
-          <div class="stat-label">Countries Reached</div>
-        </div>
-        <div>
-          <div class="stat-val">$9<sup>M</sup></div>
-          <div class="stat-label">Royalties Collected '24</div>
-        </div>
-      </div>
-      -->
-    </div>
-    <div class="about-right">
-      <p>
-        SYNCWERK• is an independent music licensing agency representing carefully curated artists and catalogues for sync opportunities across film, television, advertising, games, and digital media.
+    <p class="hero-eyebrow">Independent sync licensing</p>
+    <h1 class="hero-headline">
+      The right<br>
+      <span class="highlight">sound</span> for<br>
+      <em>every frame.</em>
+    </h1>
+    <div class="hero-sub-row">
+      <p class="hero-desc">
+        Synth-driven music for film, TV, advertising, games and online content,
+        licensed directly from the artist, with quick answers and clear terms.
       </p>
-      <p>
-        As a newly established agency, our focus is simple: build lasting relationships, champion exceptional music, and help creative projects find the right soundtrack through thoughtful, artist-first licensing.
-      </p>
-
-      <!--
-      <a href="#" class="link-arrow">
-        Our story
-        <span class="arr"></span>
-      </a>
-      -->
-
+      <div class="hero-actions">
+        <a class="btn-primary" href="contact.html#brief">Start a brief</a>
+        <a class="btn-ghost" href="catalogue.html"><span class="arrow" aria-hidden="true"></span>Explore the catalogue</a>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- CTA BAND -->
-<div class="cta-band">
-  <h2>Ready to place your<br><em>music?</em></h2>
-  <p>Submit your catalogue for review and we will match your sound with the briefs that fit — no cold calls, no guesswork.</p>
-  <div class="cta-band-actions">
-    <button class="btn-primary js-open-submit-modal">Submit Your Music</button>
-    <button class="btn-ghost">
-      <span class="arrow"></span>
-      Brief us a project
-    </button>
-  </div>
-</div>
+  <div class="ticker" aria-hidden="true"><div class="ticker-inner" data-ticker></div></div>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-logo">SYNCWERK<span>•</span></div>
+  <section class="section" aria-labelledby="what-we-do">
+    <h2 class="section-label" id="what-we-do">What we do</h2>
+    <ul class="card-grid">
+      <li class="card">
+        <p class="card-num">01</p>
+        <h3 class="card-title">Film, TV<br>&amp; Games</h3>
+        <p class="card-desc">Chillwave, retrowave and synth-pop for features, series, documentaries, trailers and games, from stories set in the '80s to modern scenes that need warmth and pulse.</p>
+      </li>
+      <li class="card">
+        <p class="card-num">02</p>
+        <h3 class="card-title">Brands &amp;<br>Advertising</h3>
+        <p class="card-desc">Music for campaigns, product launches and social content, with 15, 30 and 60-second edits prepared by the producer who wrote the track.</p>
+      </li>
+      <li class="card">
+        <p class="card-num">03</p>
+        <h3 class="card-title">Custom<br>Versions</h3>
+        <p class="card-desc">Instrumentals, stems, alternate mixes and cutdowns on request, so the music fits your edit instead of the other way round.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="section" aria-labelledby="roster-title">
+    <div class="split">
+      <div>
+        <p class="section-label section-label--tight">Who we represent</p>
+        <h2 class="split-title" id="roster-title">One artist.<br><em>Done</em><br>properly.</h2>
+      </div>
+      <div class="prose">
+        <p>
+          SYNCWERK• is a new, independent agency. Right now we represent one artist:
+          disquette•s, an Italian producer of chillwave, retrowave and synth-pop who started
+          making music on a Commodore Amiga in the mid-1990s.
+        </p>
+        <p>
+          Starting small is deliberate. Every brief gets a direct answer, and you talk to the
+          people who know exactly how each track was made and who owns it.
+        </p>
+        <a href="artists.html" class="link-arrow">Meet disquette•s <span class="arrow" aria-hidden="true"></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" aria-labelledby="cta-title">
+    <h2 id="cta-title">Have a project<br><em>in mind?</em></h2>
+    <p>Tell us about the scene, the mood and the timing. We'll come back with a shortlist from the catalogue and a clear quote.</p>
+    <div class="cta-band-actions">
+      <a class="btn-primary" href="contact.html#brief">Start a brief</a>
+      <a class="btn-ghost" href="contact.html#submit"><span class="arrow" aria-hidden="true"></span>Submit your music</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p class="footer-logo">SYNCWERK<span aria-hidden="true">•</span></p>
   <ul class="footer-links">
-    <li><a href="#">Privacy</a></li>
-    <li><a href="#">Terms</a></li>
-    <li><a href="#">Contact</a></li>
-    <li><a href="#">Instagram</a></li>
-    <li><a href="#">Spotify</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+    <li><a href="https://open.spotify.com/artist/0l0cLSyeAbCRXY4sxkH9kl" target="_blank" rel="noopener noreferrer">disquette•s on Spotify</a></li>
   </ul>
-  <div class="footer-copy">© 2026 SYNCWERK• Music Agency</div>
+  <p class="footer-copy">© 2026 SYNCWERK•</p>
 </footer>
 
-<!-- SUBMIT MODAL -->
-<div class="modal-overlay" id="submitModal" aria-hidden="true">
-  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
-    <button class="modal-close" id="modalClose" type="button" aria-label="Close">&times;</button>
-
-    <div id="modalFormWrap">
-      <div class="modal-eyebrow">Submit your music</div>
-      <h3 id="submitModalTitle">Let's hear <em>it.</em></h3>
-      <p class="modal-intro">Tell us about you and your catalogue. We review every submission and reach out when there's a fit.</p>
-
-      <form class="modal-form" id="submitForm" action="https://formspree.io/f/mppzgrvv" method="POST">
-        <div class="form-row">
-          <div class="form-field">
-            <label for="f-name">Name</label>
-            <input type="text" id="f-name" name="name" placeholder="Your full name" required>
-          </div>
-          <div class="form-field">
-            <label for="f-email">Email</label>
-            <input type="email" id="f-email" name="email" placeholder="you@email.com" required>
-          </div>
-        </div>
-        <div class="form-row">
-          <div class="form-field">
-            <label for="f-artist">Artist / Project name</label>
-            <input type="text" id="f-artist" name="artist" placeholder="How you release music" required>
-          </div>
-          <div class="form-field">
-            <label for="f-genre">Genre</label>
-            <input type="text" id="f-genre" name="genre" placeholder="e.g. Ambient, Alt Rock">
-          </div>
-        </div>
-        <div class="form-field">
-          <label for="f-links">Links to your music</label>
-          <input type="text" id="f-links" name="links" placeholder="Spotify, SoundCloud, Bandcamp…" required>
-        </div>
-        <div class="form-field">
-          <label for="f-message">Message</label>
-          <textarea id="f-message" name="message" placeholder="Anything else we should know?"></textarea>
-        </div>
-
-        <button type="submit" class="btn-primary modal-submit" id="modalSubmitBtn">Send Submission</button>
-        <div class="form-note" id="formNote" role="status" aria-live="polite"></div>
-      </form>
-    </div>
-
-    <div class="modal-success" id="modalSuccess">
-      <div class="success-mark">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-      </div>
-      <h3>Got <em>it.</em></h3>
-      <p>Thanks for sending your music our way. We'll be in touch if there's a fit for an upcoming brief.</p>
-    </div>
-  </div>
-</div>
-
-<script src="script.js"></script>
 </body>
 </html>

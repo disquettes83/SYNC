@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Contact — SYNCWERK•</title>
+<meta name="description" content="Brief SYNCWERK• on a film, TV, advertising or game project, or submit your music for representation.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SYNCWERK•">
+<meta property="og:title" content="Contact — SYNCWERK•">
+<meta property="og:description" content="Brief us on a project, or submit your music.">
+<meta name="theme-color" content="#060708">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;1,400&family=Syne:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Main">
+    <a href="index.html" class="nav-logo" aria-label="SYNCWERK home">SYNCWERK<span aria-hidden="true">•</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+    <div class="nav-menu" id="nav-menu">
+      <ul class="nav-links">
+        <li><a href="services.html">Services</a></li>
+        <li><a href="catalogue.html">Catalogue</a></li>
+        <li><a href="artists.html">Artists</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <a class="nav-cta" href="contact.html#brief">Start a brief</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero hero--page">
+    <p class="hero-eyebrow">Contact</p>
+    <h1 class="hero-headline">
+      Tell us what<br>
+      you're <span class="highlight">making.</span>
+    </h1>
+    <div class="hero-sub-row">
+      <p class="hero-desc">
+        Two ways to reach us: brief us on a project that needs music, or send us your music
+        if you'd like to be represented.
+      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#brief">Brief a project</a>
+        <a class="btn-ghost" href="#submit"><span class="arrow" aria-hidden="true"></span>Submit your music</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT BRIEF -->
+  <section class="section" id="brief" aria-labelledby="brief-title">
+    <h2 class="section-label" id="brief-title">Brief us a project</h2>
+    <div class="form-panel">
+      <p class="form-intro">Tell us about the scene, the mood and the timing. We'll reply with a shortlist from the catalogue and a clear quote.</p>
+
+      <form class="form" action="https://formspree.io/f/mppzgrvv" method="POST" data-ajax data-success="brief-success">
+        <input type="hidden" name="form_type" value="Project brief">
+        <input type="hidden" name="_subject" value="New project brief — SYNCWERK•">
+        <div class="form-honeypot" aria-hidden="true">
+          <label for="brief-gotcha">Leave this field empty</label>
+          <input type="text" id="brief-gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="brief-name">Name</label>
+            <input type="text" id="brief-name" name="name" autocomplete="name" maxlength="120" required>
+          </div>
+          <div class="form-field">
+            <label for="brief-email">Email</label>
+            <input type="email" id="brief-email" name="email" autocomplete="email" maxlength="200" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="brief-company">Company or production <span class="optional">(optional)</span></label>
+            <input type="text" id="brief-company" name="company" autocomplete="organization" maxlength="160">
+          </div>
+          <div class="form-field">
+            <label for="brief-type">Project type</label>
+            <select id="brief-type" name="project_type" required>
+              <option value="">Choose one</option>
+              <option>Film</option>
+              <option>TV or series</option>
+              <option>Advertising</option>
+              <option>Video game</option>
+              <option>Trailer</option>
+              <option>Online or social video</option>
+              <option>Podcast</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="brief-timing">Deadline <span class="optional">(optional)</span></label>
+            <input type="text" id="brief-timing" name="deadline" maxlength="120" placeholder="e.g. picture lock on 15 March">
+          </div>
+          <div class="form-field">
+            <label for="brief-usage">Media and territory <span class="optional">(optional)</span></label>
+            <input type="text" id="brief-usage" name="usage" maxlength="200" placeholder="e.g. online, worldwide, 1 year">
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="brief-message">About the project</label>
+          <textarea id="brief-message" name="message" rows="5" maxlength="4000" required placeholder="The scene, the mood, reference tracks, budget range…"></textarea>
+        </div>
+
+        <label class="form-consent" for="brief-consent">
+          <input type="checkbox" id="brief-consent" name="privacy_consent" value="yes" required>
+          <span>I have read the <a href="privacy.html">privacy notice</a> and agree to my details being used to reply to this brief.</span>
+        </label>
+
+        <button type="submit" class="btn-primary">Send brief</button>
+        <p class="form-note" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="form-success" id="brief-success" tabindex="-1" hidden>
+        <h3>Got <em>it.</em></h3>
+        <p>Thanks for the brief. We'll reply by email, usually within a few working days.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MUSIC SUBMISSION -->
+  <section class="section" id="submit" aria-labelledby="submit-title">
+    <h2 class="section-label" id="submit-title">Submit your music</h2>
+    <div class="form-panel">
+      <p class="form-intro">We're growing the roster slowly. We listen to every submission and get in touch when your music fits the briefs we see.</p>
+
+      <form class="form" action="https://formspree.io/f/mppzgrvv" method="POST" data-ajax data-success="submit-success">
+        <input type="hidden" name="form_type" value="Music submission">
+        <input type="hidden" name="_subject" value="New music submission — SYNCWERK•">
+        <div class="form-honeypot" aria-hidden="true">
+          <label for="submit-gotcha">Leave this field empty</label>
+          <input type="text" id="submit-gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="submit-name">Name</label>
+            <input type="text" id="submit-name" name="name" autocomplete="name" maxlength="120" required>
+          </div>
+          <div class="form-field">
+            <label for="submit-email">Email</label>
+            <input type="email" id="submit-email" name="email" autocomplete="email" maxlength="200" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="submit-artist">Artist or project name</label>
+            <input type="text" id="submit-artist" name="artist" maxlength="120" required>
+          </div>
+          <div class="form-field">
+            <label for="submit-genre">Genre <span class="optional">(optional)</span></label>
+            <input type="text" id="submit-genre" name="genre" maxlength="120" placeholder="e.g. Synth-pop, Ambient">
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="submit-links">Links to your music</label>
+          <textarea id="submit-links" name="links" rows="3" maxlength="1000" required placeholder="Spotify, Bandcamp, SoundCloud or a private folder"></textarea>
+        </div>
+        <div class="form-field">
+          <label for="submit-message">Message <span class="optional">(optional)</span></label>
+          <textarea id="submit-message" name="message" rows="4" maxlength="4000" placeholder="Do you own your masters and publishing? Anything else we should know?"></textarea>
+        </div>
+
+        <label class="form-consent" for="submit-consent">
+          <input type="checkbox" id="submit-consent" name="privacy_consent" value="yes" required>
+          <span>I have read the <a href="privacy.html">privacy notice</a> and agree to my details being used to review this submission.</span>
+        </label>
+
+        <button type="submit" class="btn-primary">Send submission</button>
+        <p class="form-note" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="form-success" id="submit-success" tabindex="-1" hidden>
+        <h3>Thanks for <em>sharing.</em></h3>
+        <p>We've received your music. We'll be in touch if it fits an upcoming brief.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p class="footer-logo">SYNCWERK<span aria-hidden="true">•</span></p>
+  <ul class="footer-links">
+    <li><a href="contact.html" aria-current="page">Contact</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+    <li><a href="https://open.spotify.com/artist/0l0cLSyeAbCRXY4sxkH9kl" target="_blank" rel="noopener noreferrer">disquette•s on Spotify</a></li>
+  </ul>
+  <p class="footer-copy">© 2026 SYNCWERK•</p>
+</footer>
+
+</body>
+</html>
